@@ -1,0 +1,99 @@
+<menu>
+    <menuitem label='Início'>
+        <icon>fa:home fa-fw</icon>
+        <action>WelcomeView</action>
+    </menuitem>
+    
+    <menuitem label='Dashboard'>
+        <icon>fa:tachometer-alt fa-fw</icon>
+        <action>Dashboard</action>
+    </menuitem>
+    
+    <menuitem label='Alunos'>
+        <icon>fas:users fa-fw</icon>
+        <menu>
+            <menuitem label='Lista de Alunos'>
+                <icon>fas:list fa-fw</icon>
+                <action>AlunoList</action>
+            </menuitem>
+            <menuitem label='Novo Aluno'>
+                <icon>fas:user-plus fa-fw</icon>
+                <action>AlunoForm</action>
+            </menuitem>
+        </menu>
+    </menuitem>
+    
+    <menuitem label='Salas'>
+        <icon>fas:door-open fa-fw</icon>
+        <menu>
+            <menuitem label='Lista de Salas'>
+                <icon>fas:list fa-fw</icon>
+                <action>SalaList</action>
+            </menuitem>
+            <menuitem label='Nova Sala'>
+                <icon>fas:plus fa-fw</icon>
+                <action>SalaForm</action>
+            </menuitem>
+        </menu>
+    </menuitem>
+    
+    <menuitem label='Agenda'>
+        <icon>fas:calendar-check fa-fw</icon>
+        <menu>
+            <menuitem label='Cadastrar Agenda'>
+                <icon>fas:list fa-fw</icon>
+                <action>AgendaList</action>
+            </menuitem>
+            <menuitem label='Nova Agenda'>
+                <icon>fas:plus fa-fw</icon>
+                <action>AgendaForm</action>
+            </menuitem>
+        </menu>
+    </menuitem>
+    
+    <menuitem label='Agendamentos'>
+        <icon>fas:calendar fa-fw</icon>
+        <menu>
+            <menuitem label='Lista de Agendamentos'>
+                <icon>fas:list fa-fw</icon>
+                <action>AgendamentoList</action>
+            </menuitem>
+            <menuitem label='Novo Agendamento'>
+                <icon>fas:plus fa-fw</icon>
+                <action>AgendamentoForm</action>
+            </menuitem>
+        </menu>
+    </menuitem>
+    
+    <menuitem label='Unidades'>
+        <icon>fas:building fa-fw</icon>
+        <menu>
+            <menuitem label='Lista de Unidades'>
+                <icon>fas:list fa-fw</icon>
+                <action>UnidadeList</action>
+            </menuitem>
+            <menuitem label='Nova Unidade'>
+                <icon>fas:plus fa-fw</icon>
+                <action>UnidadeForm</action>
+            </menuitem>
+        </menu>
+    </menuitem>
+    
+    <menuitem label='Sistema'>
+        <icon>fa:cog fa-fw</icon>
+        <menu>
+            <menuitem label='Inicializar Sistema'>
+                <icon>fas:database fa-fw</icon>
+                <action>InicializarSistema</action>
+            </menuitem>
+            <menuitem label='Login'>
+                <icon>fas:sign-in-alt fa-fw</icon>
+                <action>LoginForm</action>
+            </menuitem>
+            <menuitem label='Logout'>
+                <icon>fas:sign-out-alt fa-fw</icon>
+                <action>LogoutForm</action>
+            </menuitem>
+        </menu>
+    </menuitem>
+</menu>

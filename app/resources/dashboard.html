@@ -1,0 +1,155 @@
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-3">
+            <div class="info-box">
+                <span class="info-box-icon bg-blue"><i class="fa fa-calendar"></i></span>
+                <div class="info-box-content">
+                    <span class="info-box-text">Total de Agendamentos</span>
+                    <span class="info-box-number">{total_agendamentos}</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="info-box">
+                <span class="info-box-icon bg-green"><i class="fa fa-clock"></i></span>
+                <div class="info-box-content">
+                    <span class="info-box-text">Hoje</span>
+                    <span class="info-box-number">{agendamentos_hoje}</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="info-box">
+                <span class="info-box-icon bg-orange"><i class="fa fa-calendar-week"></i></span>
+                <div class="info-box-content">
+                    <span class="info-box-text">Esta Semana</span>
+                    <span class="info-box-number">{agendamentos_semana}</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="info-box">
+                <span class="info-box-icon bg-red"><i class="fa fa-calendar-alt"></i></span>
+                <div class="info-box-content">
+                    <span class="info-box-text">Este Mês</span>
+                    <span class="info-box-number">{agendamentos_mes}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row">
+        <div class="col-md-6">
+            <div class="box">
+                <div class="box-header">
+                    <h3 class="box-title">Agendamentos por Status</h3>
+                </div>
+                <div class="box-body">
+                    <canvas id="statusChart" width="400" height="200"></canvas>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="box">
+                <div class="box-header">
+                    <h3 class="box-title">Estatísticas</h3>
+                </div>
+                <div class="box-body">
+                    <table class="table table-striped">
+                        <tr><td>Agendados</td><td><span class="label label-info">{agendados}</span></td></tr>
+                        <tr><td>Confirmados</td><td><span class="label label-success">{confirmados}</span></td></tr>
+                        <tr><td>Cancelados</td><td><span class="label label-danger">{cancelados}</span></td></tr>
+                        <tr><td>Realizados</td><td><span class="label label-primary">{realizados}</span></td></tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.info-box {
+    display: block;
+    min-height: 90px;
+    background: #fff;
+    width: 100%;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+    border-radius: 2px;
+    margin-bottom: 15px;
+}
+
+.info-box-icon {
+    border-top-left-radius: 2px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 2px;
+    display: block;
+    float: left;
+    height: 90px;
+    width: 90px;
+    text-align: center;
+    font-size: 45px;
+    line-height: 90px;
+    background: rgba(0,0,0,0.2);
+}
+
+.info-box-icon > i {
+    color: #fff;
+}
+
+.info-box-content {
+    padding: 5px 10px;
+    margin-left: 90px;
+}
+
+.info-box-number {
+    display: block;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.info-box-text {
+    display: block;
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.bg-blue { background-color: #3498db !important; }
+.bg-green { background-color: #2ecc71 !important; }
+.bg-orange { background-color: #f39c12 !important; }
+.bg-red { background-color: #e74c3c !important; }
+
+.box {
+    position: relative;
+    border-radius: 3px;
+    background: #ffffff;
+    border-top: 3px solid #d2d6de;
+    margin-bottom: 20px;
+    width: 100%;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+.box-header {
+    border-bottom: 1px solid #f4f4f4;
+    color: #444;
+    display: block;
+    padding: 10px;
+    position: relative;
+}
+
+.box-title {
+    font-size: 18px;
+    margin: 0;
+    line-height: 1;
+}
+
+.box-body {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 3px;
+    border-bottom-left-radius: 3px;
+    padding: 10px;
+}
+</style>
